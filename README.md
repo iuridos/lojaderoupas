@@ -1,6 +1,6 @@
 # 👕 Loja de Roupas
 
-Projeto de **loja virtual de roupas**, desenvolvido com HTML, CSS e JavaScript, com foco em layout responsivo, organização visual e navegação no front-end.
+Projeto de **loja virtual de roupas**, desenvolvido com HTML e CSS, com foco em layout responsivo, organização visual e navegação no front-end.
 
 O projeto simula um e-commerce de vestuário, priorizando **experiência do usuário (UI/UX)** e estrutura clara das páginas.
 
@@ -23,7 +23,6 @@ O projeto simula um e-commerce de vestuário, priorizando **experiência do usu�
 ## 🛠 Tecnologias Utilizadas
 - HTML5
 - CSS3
-- JavaScript
 - Git / GitHub Pages
 
 ---
